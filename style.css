@@ -1,0 +1,195 @@
+:root {
+  --primary: #1f467d;
+}
+
+
+
+/* Style global de la page */
+body {
+  font-family: "Trebuchet MS", sans-serif;
+  background-color: #e9ecef;
+  margin: 0;
+  padding: 0;
+}
+
+/* Conteneur principal */
+body > header,
+body > section {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+/* En-tête */
+header {
+  background-color: var(--primary);
+  color: white;
+  padding: 24px 16px;
+}
+
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+header p {
+  margin-top: 8px;
+  font-size: 1.1rem;
+}
+
+/* Titres des sections */
+section h2 {
+  color: var(--primary);
+  border-bottom: 2px solid var(--primary);
+  padding-bottom: 4px;
+}
+
+
+/* Sections */
+section {
+  background-color: white;
+  margin-top: 12px;
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Listes */
+ul {
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+/* Section contact */
+section:last-of-type p {
+  margin: 4px 0;
+}
+
+/* Mise en page à deux colonnes */
+.container {
+  display: flex;
+  max-width: 1000px;
+  margin: 20px auto;
+  gap: 20px;
+}
+
+/* Colonne gauche */
+.left-column {
+  width: 30%;
+}
+
+/* Colonne droite */
+.right-column {
+  width: 70%;
+}
+
+/* Option : rendre la colonne gauche légèrement différente */
+.left-column section {
+  background-color: #f7f9fb;
+}
+
+/* Style des deux colonnes */
+.left-column section,
+.right-column section {
+  background-color: white;
+  padding: 16px;
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  margin-bottom: 12px;
+}
+
+/* Contenu de l'en-tête */
+.header-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.header-text h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.header-text p {
+  margin-top: 6px;
+  font-size: 1.1rem;
+}
+
+/* Photo de profil dans l'en-tête */
+.header-photo img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #ffffff;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.left-column section {
+  background-color: #f7f9fb; /* léger bleu clair */
+}
+
+section {
+  padding: 20px !important;
+}
+
+.container {
+  margin-top: 20px;
+}
+
+/* Mise en page responsive pour les petits écrans */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    padding: 10px;
+  }
+
+  .left-column,
+  .right-column {
+    width: 100%;
+  }
+
+  header {
+    text-align: center;
+  }
+
+  .header-content {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+}
+
+.menu {
+  background-color: #ffffff;
+  padding: 10px 0;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+}
+
+.menu a {
+  margin: 0 15px;
+  font-weight: bold;
+  color: var(--primary);
+  text-decoration: none;
+}
+
+.menu a:hover {
+  text-decoration: underline;
+}
